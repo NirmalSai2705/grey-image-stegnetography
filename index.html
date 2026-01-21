@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Data Hiding</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h2>Image Data Hiding</h2>
+    <p class="desc">Character Hiding using Grayscale Image</p>
+
+    <div class="field">
+        <label>Choose Image</label>
+        <input type="file" id="imgInput" accept="image/*">
+    </div>
+
+    <div class="canvas-wrap">
+        <div>
+            <p>Original</p>
+            <canvas id="origCanvas"></canvas>
+        </div>
+        <div>
+            <p>Grayscale</p>
+            <canvas id="grayCanvas"></canvas>
+        </div>
+    </div>
+
+    <div class="field">
+        <label>Enter Character</label>
+        <input type="text" id="charBox" maxlength="1" placeholder="A">
+    </div>
+
+    <div class="btn-row">
+        <button id="hideBtn">Hide</button>
+        <button id="revealBtn">Reveal & Speak</button>
+    </div>
+
+    <div class="result">
+        Result: <span id="resultChar">-</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
